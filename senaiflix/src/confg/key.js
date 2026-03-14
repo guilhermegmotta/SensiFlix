@@ -1,1 +1,0 @@
-export const apikey = "38fbc7492bea6be546b3369a7a0dda43"
